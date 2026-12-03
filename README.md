@@ -76,3 +76,8 @@ python jobhunt.py fetch --dry-run && python jobhunt.py publish --dry-run   # no 
 python jobhunt.py fetch --max-jobs 3                                       # small real run
 python jobhunt.py publish
 ```
+
+## License
+
+[MIT](LICENSE). Use it, change it, share it. No warranty. You are responsible for
+complying with each job board's terms and for how you use your own data and API keys.
