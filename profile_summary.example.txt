@@ -1,0 +1,23 @@
+FILL_ME — replace this whole file with a plain-text summary of YOU.
+
+Claude builds it from your LinkedIn PDF and CV during onboarding. Lead with your
+strongest, most role-relevant points. Suggested shape:
+
+<Your name> — <headline>
+<City, Country>
+Targeting: <the roles you want, seniority, what you'd also consider>
+
+TOP SKILLS
+- ...
+
+CORE EXPERIENCE (with real numbers and outcomes)
+- ...
+
+EXPERIENCE (employer, title, years)
+- ...
+
+EDUCATION / CERTIFICATIONS
+- ...
+
+Hard gaps (things you do NOT have — the scorer must not pretend you do)
+- ...

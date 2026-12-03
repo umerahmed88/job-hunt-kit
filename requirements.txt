@@ -1,0 +1,5 @@
+apify-client>=3.0
+gspread>=6.0
+PyYAML>=6.0
+pdfplumber>=0.11   # only used by extract_profile.py
+pytest>=8.0        # dev/testing only

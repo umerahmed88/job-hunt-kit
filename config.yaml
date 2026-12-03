@@ -1,0 +1,47 @@
+# config.yaml — everything candidate-specific lives here (plus facts_about_me.yaml
+# and profile_summary.txt). Claude fills this in during onboarding (see CLAUDE.md).
+# Any value containing FILL_ME stops the run until you replace it.
+
+search:
+  # Role-shaped job titles you would genuinely apply for (3-10 works well).
+  # LinkedIn search is title-weighted, so "Product Manager" beats a bare tool name.
+  keywords:
+    - "FILL_ME job title 1"
+    - "FILL_ME job title 2"
+  # City/country strings, exactly as you would type them into LinkedIn.
+  locations:
+    - "FILL_ME City, Country"
+  # Optional remote-only searches (a broad country/region). Leave empty to skip.
+  remote_locations: []
+  last_hours: 24          # only jobs posted in the last N hours (early-applicant edge)
+  full_time_only: true
+  results_per_search: 50
+
+boards:
+  linkedin: true          # ~ $1 per 1,000 results on Apify
+  indeed: true            # ~ $3 per 1,000
+  bayt: false             # Middle East board; needs market.bayt_country_slug
+  google_jobs: false      # ~ $10 per 1,000; unverified, test small before enabling
+
+market:
+  indeed_country: "FILL_ME"      # Indeed country code, e.g. "SA", "US", "GB", "AE"
+  google_country: "FILL_ME"      # lowercase, e.g. "sa", "us", "gb"
+  bayt_country_slug: ""          # e.g. "saudi-arabia" (only if boards.bayt is true)
+
+filters:
+  # Drop jobs unrelated to your target roles BEFORE scoring. A job is kept if its
+  # title/description contains ANY of these phrases (case-insensitive substring)
+  # or ANY of the acronyms as a whole word. Leave both empty to disable the filter.
+  relevance_terms: []
+  relevance_acronyms: []
+  # Drop jobs whose title/description contains any of these phrases (hard
+  # eligibility blockers, e.g. "citizens only", "security clearance required").
+  exclude_phrases: []
+
+run:
+  max_jobs_per_run: 60    # cap per run so the first (empty-Sheet) run isn't huge
+  sheet_tab: "jobs"
+
+notify:
+  min_score: 7            # email only jobs scoring at least this (1-10)
+  top_n: 3                # how many top fits to include in the email

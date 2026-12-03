@@ -1,0 +1,9 @@
+# Personal data — never commit these to a shared repo
+profile_summary.txt
+facts_about_me.yaml
+*.pdf
+work/*
+!work/.gitkeep
+# Secrets
+.env
+service-account*.json

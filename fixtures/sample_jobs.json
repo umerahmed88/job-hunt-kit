@@ -1,0 +1,34 @@
+[
+  {
+    "link": "https://www.linkedin.com/jobs/view/ai-solutions-consultant-at-acme-4419251423?refId=abc&trackingId=xyz&position=1",
+    "title": "AI Solutions Consultant",
+    "companyName": "Acme AI",
+    "location": "Riyadh, Saudi Arabia",
+    "seniorityLevel": "Mid-Senior level",
+    "employmentType": "Full-time",
+    "description": "We are hiring an AI Solutions Consultant to design and deploy production AI systems for Saudi enterprises. You will engage stakeholders, build proofs of concept, and translate business needs into solutions. Arabic and English required. Experience with automation and voice AI a plus."
+  },
+  {
+    "link": "https://www.linkedin.com/jobs/view/ai-solutions-consultant-at-acme-4419251423?refId=DIFFERENT&position=9",
+    "title": "AI Solutions Consultant",
+    "companyName": "Acme AI",
+    "location": "Riyadh, Saudi Arabia",
+    "seniorityLevel": "Mid-Senior level",
+    "employmentType": "Full-time",
+    "description": "Duplicate of the job above but with different tracking params — should be deduped away by job ID."
+  },
+  {
+    "link": "https://www.linkedin.com/jobs/view/senior-ml-engineer-at-bigco-3692563200?refId=q&position=2",
+    "title": "Senior Machine Learning Engineer",
+    "companyName": "BigCo",
+    "location": "Jeddah, Saudi Arabia",
+    "seniorityLevel": "Senior",
+    "employmentType": "Full-time",
+    "description": "Deep ML role: train and deploy models in PyTorch/TensorFlow. Requires BSc/MSc in Computer Science and 8+ years of ML engineering. This should score LOW for a no-code AI delivery profile — a good test of honest scoring."
+  },
+  {
+    "title": "No URL job — should be dropped",
+    "companyName": "Ghost Corp",
+    "location": "Riyadh"
+  }
+]

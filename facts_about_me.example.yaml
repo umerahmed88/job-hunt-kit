@@ -1,0 +1,16 @@
+# facts_about_me.example.yaml  ->  copy to facts_about_me.yaml (git-ignored) and fill in
+# YOUR verified factual answers to common application screening questions.
+# They are pasted into the Sheet VERBATIM. The scoring step never writes these,
+# so nothing invented ends up in an application in your name.
+# Replace every FILL_ME. The run refuses to start while any remain.
+# Add or remove keys freely (every key becomes a line in the Sheet).
+
+total_years_experience: "FILL_ME"      # e.g. "8 years in product management"
+notice_period: "FILL_ME"               # e.g. "Immediate", "30 days"
+work_authorization: "FILL_ME"          # your right to work where you are applying; be precise
+requires_sponsorship: "FILL_ME"        # "Yes" / "No"
+salary_expectation: "FILL_ME"          # include currency and period, e.g. "USD 6,000-8,000 / month"
+current_location: "FILL_ME"
+location_preference: "FILL_ME"         # cities you'd work in / relocate to / remote
+highest_education: "FILL_ME"
+languages: "FILL_ME"
